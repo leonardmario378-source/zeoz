@@ -1,0 +1,19 @@
+# ZEOZ Risk Manager
+
+class RiskManager:
+
+    def __init__(self, risk_percent=1):
+        self.risk_percent = risk_percent
+
+    def check_risk(self):
+        if self.risk_percent > 1:
+            return "Risk too high"
+        return "Risk level accepted"
+
+    def get_risk(self):
+        return self.risk_percent
+
+
+if __name__ == "__main__":
+    manager = RiskManager()
+    print(manager.check_risk())
