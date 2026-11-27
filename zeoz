@@ -1,0 +1,29 @@
+# ZEOZ Trading Bot
+# Main program
+
+class ZEOZ:
+    def __init__(self):
+        self.name = "ZEOZ"
+        self.version = "1.0"
+        self.markets = [
+            "Volatility 75",
+            "Volatility 50",
+            "Volatility 100",
+            "Boom 500",
+            "Crash 500",
+            "Crash 1000",
+            "Step Index",
+            "Gold",
+            "Forex"
+        ]
+
+    def show_markets(self):
+        print("Welcome to ZEOZ")
+        print("Markets available:")
+        for market in self.markets:
+            print("-", market)
+
+
+if __name__ == "__main__":
+    bot = ZEOZ()
+    bot.show_markets()
