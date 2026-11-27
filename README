@@ -1,0 +1,22 @@
+# ZEOZ Trading Bot
+
+ZEOZ is an automated trading system designed for MT5.
+
+## Features
+- Forex market scanner
+- Deriv synthetic indices scanner
+- Gold market scanner
+- Scalping mode
+- Day trading mode
+- Swing trading mode
+- Risk management
+- Automated trade execution
+
+## Supported Markets
+- Volatility 75
+- Volatility 50
+- Volatility 100
+- Boom 500
+- Crash 500
+- Crash 1000
+- Step Index
